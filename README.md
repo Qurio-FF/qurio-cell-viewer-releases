@@ -14,11 +14,20 @@ Qurio Cell Viewer is a free, read-only Windows application for viewing large CSV
 
 Explore huge files, search for data, split structured logs into columns, and inspect long or multiline cell contents in a dedicated lower pane.
 
-### 500GB LOG / 5.7 Billion Rows — Last Row & Long Text
+### 500 GB LOG / Approx. 5.7 Billion Rows — Final Row and Long Text (Different File from the Video)
 
 ![500GB LOG / 5.7 Billion Rows — Last Row & Long Text](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-en.png)
 
-### Watch the Demos
+### Reopening 500 GB-Class Files
+
+| Test file | Rows | Demo |
+|---|---:|---|
+| Approx. 546 GB CSV | 8.1 billion | [▶ Watch the CSV demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-csv-second-load.mp4) |
+| 500 GB LOG | 3,669,950,004 | [▶ Watch the LOG demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-log-second-load.mp4) |
+
+The videos reuse an existing index to reopen each file and show a cell in the final row. The first load of each file took about 1 hour and 10 minutes, including index creation.
+
+### Watch the Basic Demos
 
 Click an image to watch the MP4 demonstration on our official website.
 
@@ -43,8 +52,10 @@ Qurio Cell Viewer is designed to handle very large files.
 
 | File type | File size | Rows |
 |---|---:|---:|
-| CSV | 124 GB | 2 billion |
-| LOG | 500 GB | Approx. 5.7 billion |
+| CSV | Approx. 546 GB | 8.1 billion |
+| LOG (video) | 500 GB | 3,669,950,004 |
+| LOG (screenshot) | 500 GB | Approx. 5.7 billion |
+| CSV (screenshot below) | 124 GB | 2 billion |
 
 These figures represent actual file-opening and display tests, not virtual row expansion. Search and column-splitting features were also tested using files of other sizes.
 
@@ -133,11 +144,20 @@ Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソ
 
 大容量ファイルの表示・検索、LOG/TXTの列分割表示、長文・複数行セルの下ペイン表示に対応しています。
 
-### 500GB・約57億行のLOG — 最終行と長文表示
+### 500GB級・約57億行のLOG（デモ動画とは別のテストファイル）— 最終行と長文表示
 
 ![500GB・約57億行のLOG — 最終行と長文表示](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-ja.png)
 
-### 操作動画を見る
+### 500GB級ファイルを再オープン
+
+| テストファイル | 行数 | デモ動画 |
+|---|---:|---|
+| 約546 GBのCSV | 81億行 | [▶ CSVの実演を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-csv-second-load.mp4) |
+| 500 GBのLOG | 3,669,950,004行 | [▶ LOGの実演を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-log-second-load.mp4) |
+
+動画では作成済みの索引を使って各ファイルを開き、最終行のセルを表示します。初回の読み込みは、索引作成を含めてどちらも約1時間10分でした。
+
+### 基本操作の動画を見る
 
 画像をクリックすると、公式サイトのMP4動画が開きます。
 
@@ -160,8 +180,10 @@ Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソ
 
 | ファイル形式 | サイズ | 行数 |
 |---|---:|---:|
-| CSV | 124GB | 20億行 |
-| LOG | 500GB | 約57億行 |
+| CSV | 約546 GB | 81億行 |
+| LOG（デモ動画） | 500 GB | 3,669,950,004行 |
+| LOG（画面イメージ） | 500 GB | 約57億行 |
+| CSV（下の画面イメージ） | 124 GB | 20億行 |
 
 これらは仮想拡張ではなく、実ファイルの読み込み・表示検証結果です。検索や列分割などの操作は、別のファイルサイズ・行数でも検証しています。
 
