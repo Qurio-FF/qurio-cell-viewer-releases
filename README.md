@@ -14,6 +14,15 @@ Qurio Cell Viewer is a free, read-only Windows application for viewing large CSV
 
 Explore huge files, search for data, split structured logs into columns, and inspect long or multiline cell contents in a dedicated lower pane.
 
+### Reopening 2 TB Virtual CSV and LOG Files
+
+Each generated test file had a logical size of 2 TB (2,000,000,000,000 bytes) on a virtual drive. The initial load took about 50 minutes in these tests, including index creation. The videos show the subsequent open using the saved index and inspection of a cell in the final row or line.
+
+| Format | Final row or line | Demo | Screenshot |
+| --- | ---: | --- | --- |
+| CSV | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-en.png) |
+| LOG | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-log-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-2tb-en.png) |
+
 ### 500 GB LOG / Approx. 5.7 Billion Rows — Final Row and Long Text (Different File from the Video)
 
 ![500GB LOG / 5.7 Billion Rows — Last Row & Long Text](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-en.png)
@@ -143,6 +152,15 @@ Support for macOS and Linux will be considered based on user demand.
 Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソフト感覚で閲覧できるWindows向け無料ビューアです。
 
 大容量ファイルの表示・検索、LOG/TXTの列分割表示、長文・複数行セルの下ペイン表示に対応しています。
+
+### 2 TB相当の仮想CSV・LOGを再オープン
+
+仮想ドライブ上で生成したテストファイルは、CSV・LOGそれぞれ論理サイズ2 TB（2,000,000,000,000バイト）です。この検証では、初回の読み込みは索引作成を含めて約50分でした。動画では作成済みの索引を使って再オープンし、最終行のセルを下ペインで確認します。
+
+| 形式 | 最終行 | 動画 | 画面 |
+| --- | ---: | --- | --- |
+| CSV | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-ja.png) |
+| LOG | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-log-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-2tb-ja.png) |
 
 ### 500GB級・約57億行のLOG（デモ動画とは別のテストファイル）— 最終行と長文表示
 
