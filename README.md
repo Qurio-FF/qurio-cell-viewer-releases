@@ -1,6 +1,6 @@
 # Qurio Cell Viewer
 
-**Free Large CSV, TSV, LOG & TXT File Viewer for Windows**
+**Free Windows viewer for large CSV, TSV, LOG, and TXT files, with log analysis**
 
 [English](#english) | [日本語](#日本語)
 
@@ -12,44 +12,19 @@
 
 Qurio Cell Viewer is a free, read-only Windows application for viewing large CSV, TSV, LOG, and TXT files in a spreadsheet-like interface.
 
-Explore huge files, search for data, split structured logs into columns, and inspect long or multiline cell contents in a dedicated lower pane.
+Open the part of a large log you need, filter and count errors, and compare events across files in time order.
 
-### Reopening 2 TB Virtual CSV and LOG Files
+**[Download Qurio Cell Viewer v1.0.0 for Windows x64](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/download/v1.0.0/QurioCellViewer-Setup-1.0.0.exe)**
 
-Each generated test file had a logical size of 2 TB (2,000,000,000,000 bytes) on a virtual drive. The initial load took about 50 minutes in these tests, including index creation. The videos show the subsequent open using the saved index and inspection of a cell in the final row or line.
+[Release details](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/tag/v1.0.0) · [All releases](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases) · [Product page](https://www.quriotechnos.com/en/software.html?productId=qurio-cell-viewer) · [User guide](https://www.quriotechnos.com/en/software/qurio-cell-viewer/manual.html)
 
-| Format | Final row or line | Demo | Screenshot |
-| --- | ---: | --- | --- |
-| CSV | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-en.png) |
-| LOG | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-log-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-2tb-en.png) |
+### Log Analysis in v1.0.0
 
-### 500 GB LOG / Approx. 5.7 Billion Rows — Final Row and Long Text (Different File from the Video)
+1. **Open the part you need.** Open the first or last lines, both ends, or a range starting at a specific line in a LOG or TXT file. Split timestamps, levels, and messages into columns and save your layout as a preset.
+2. **Filter and investigate.** Combine log levels, message keywords, and a time range. Save filters for reuse, tally values by column or time interval, and export matching rows to CSV or TSV. Pin rows you want to revisit.
+3. **Compare logs in time order.** View events from multiple LOG and TXT files in one timeline. Select a source row number to read the original line.
 
-![500GB LOG / 5.7 Billion Rows — Last Row & Long Text](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-en.png)
-
-### Reopening 500 GB-Class Files
-
-| Test file | Rows | Demo |
-|---|---:|---|
-| Approx. 546 GB CSV | 8.1 billion | [▶ Watch the CSV demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-csv-second-load.mp4) |
-| 500 GB LOG | 3,669,950,004 | [▶ Watch the LOG demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-log-second-load.mp4) |
-
-The videos reuse an existing index to reopen each file and show a cell in the final row. The first load of each file took about 1 hour and 10 minutes, including index creation.
-
-### Watch the Basic Demos
-
-Click an image to watch the MP4 demonstration on our official website.
-
-| ▶ CSV / TSV Demo | ▶ LOG / TXT Demo |
-|:---:|:---:|
-| [![Watch CSV / TSV Demo](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2b-en.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [![Watch LOG / TXT Demo](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-search-en.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
-| [▶ Play CSV / TSV video](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [▶ Play LOG / TXT video](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
-
----
-
-### Get Qurio Cell Viewer
-
-**[Download for Windows x64 (GitHub Releases)](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases)**
+[See the log analysis workflow](https://www.quriotechnos.com/en/software.html?productId=qurio-cell-viewer#log-analysis) · [Download sample logs for comparing files (ZIP)](https://www.quriotechnos.com/downloads/qurio-cell-log-timeline-samples.zip)
 
 ### Key Features
 
@@ -92,6 +67,7 @@ Select a cell to view its contents in the dedicated lower pane.
 - View multiline text with line numbers
 - Enable or disable text wrapping
 - Inspect cell information and text position
+- Auto-format JSON, HTML, and XML for easier reading
 
 ### Additional Features
 
@@ -100,23 +76,46 @@ Select a cell to view its contents in the dedicated lower pane.
 - Adjustable display zoom and font settings
 - Japanese and English user interfaces
 - CSV / TSV file splitting and merging
+- Follow the tail of a LOG or TXT file as it grows
+- Share column and time-based tallies by email using a configured SMTP server
 - Print preview and printing
-
-### Download
-
-Download the Windows x64 installer from the latest GitHub Release.
-
-**[Download Qurio Cell Viewer](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases)**
-
-Select the file named `QurioCellViewer-Setup-<version>.exe`.
-
-The application is free and read-only. It does not automatically change Windows file associations.
 
 ### Supported Operating Systems
 
-Qurio Cell Viewer is currently available for Windows x64.
+Qurio Cell Viewer supports Windows 11 (64-bit, x64). The viewer is read-only and does not automatically change Windows file associations.
 
 Support for macOS and Linux will be considered based on user demand.
+
+### Reopening 2 TB Virtual CSV and LOG Files
+
+Each generated test file had a logical size of 2 TB (2,000,000,000,000 bytes) on a virtual drive. The initial load took about 50 minutes in these tests, including index creation. The videos show the subsequent open using the saved index and inspection of a cell in the final row or line.
+
+| Format | Final row or line | Demo | Screenshot |
+| --- | ---: | --- | --- |
+| CSV | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-en.png) |
+| LOG | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-log-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-2tb-en.png) |
+
+### 500 GB LOG / Approx. 5.7 Billion Rows — Final Row and Long Text (Different File from the Video)
+
+![500GB LOG / 5.7 Billion Rows — Last Row & Long Text](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-en.png)
+
+### Reopening 500 GB-Class Files
+
+| Test file | Rows | Demo |
+|---|---:|---|
+| Approx. 546 GB CSV | 8.1 billion | [▶ Watch the CSV demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-csv-second-load.mp4) |
+| 500 GB LOG | 3,669,950,004 | [▶ Watch the LOG demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-log-second-load.mp4) |
+
+The videos reuse an existing index to reopen each file and show a cell in the final row. The first load of each file took about 1 hour and 10 minutes, including index creation.
+
+### Watch the Basic Demos
+
+Click an image to watch the MP4 demonstration on our official website.
+
+| ▶ CSV / TSV Demo | ▶ LOG / TXT Demo |
+|:---:|:---:|
+| [![Watch CSV / TSV Demo](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2b-en.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [![Watch LOG / TXT Demo](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-search-en.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
+| [▶ Play CSV / TSV video](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [▶ Play LOG / TXT video](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
 
 ### Screenshots and Demos
 
@@ -151,44 +150,19 @@ Support for macOS and Linux will be considered based on user demand.
 
 Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソフト感覚で閲覧できるWindows向け無料ビューアです。
 
-大容量ファイルの表示・検索、LOG/TXTの列分割表示、長文・複数行セルの下ペイン表示に対応しています。
+巨大ログの必要な範囲を開き、エラーの絞り込み・集計から、複数ログの時系列比較まで行えます。
 
-### 2 TB相当の仮想CSV・LOGを再オープン
+**[Qurio Cell Viewer v1.0.0を無料ダウンロード（Windows x64）](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/download/v1.0.0/QurioCellViewer-Setup-1.0.0.exe)**
 
-仮想ドライブ上で生成したテストファイルは、CSV・LOGそれぞれ論理サイズ2 TB（2,000,000,000,000バイト）です。この検証では、初回の読み込みは索引作成を含めて約50分でした。動画では作成済みの索引を使って再オープンし、最終行のセルを下ペインで確認します。
+[リリース詳細](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/tag/v1.0.0) · [過去のリリース](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases) · [製品ページ](https://www.quriotechnos.com/ja/software.html?productId=qurio-cell-viewer) · [操作マニュアル](https://www.quriotechnos.com/ja/software/qurio-cell-viewer/manual.html)
 
-| 形式 | 最終行 | 動画 | 画面 |
-| --- | ---: | --- | --- |
-| CSV | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-ja.png) |
-| LOG | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-log-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-2tb-ja.png) |
+### v1.0.0のログ解析
 
-### 500GB級・約57億行のLOG（デモ動画とは別のテストファイル）— 最終行と長文表示
+1. **必要な範囲を開く。** LOG／TXTの先頭・末尾・両端・指定行から必要な部分を読み込みます。日時・レベル・本文などを列に分け、列分割の設定をプリセットに保存できます。
+2. **絞り込んで調べる。** ログレベル、本文のキーワード、日時範囲を組み合わせ、調査条件を保存・再利用できます。列別・時間帯別に集計し、一致した行はCSV／TSVに出力できます。気になる行はピン留めして後から確認できます。
+3. **複数ログを時刻順に見比べる。** 別々のLOG／TXTを一つの時系列に並べ、元の行番号からログの原文を確認できます。
 
-![500GB・約57億行のLOG — 最終行と長文表示](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-ja.png)
-
-### 500GB級ファイルを再オープン
-
-| テストファイル | 行数 | デモ動画 |
-|---|---:|---|
-| 約546 GBのCSV | 81億行 | [▶ CSVの実演を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-csv-second-load.mp4) |
-| 500 GBのLOG | 3,669,950,004行 | [▶ LOGの実演を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-log-second-load.mp4) |
-
-動画では作成済みの索引を使って各ファイルを開き、最終行のセルを表示します。初回の読み込みは、索引作成を含めてどちらも約1時間10分でした。
-
-### 基本操作の動画を見る
-
-画像をクリックすると、公式サイトのMP4動画が開きます。
-
-| ▶ CSV / TSV 操作デモ | ▶ LOG / TXT 操作デモ |
-|:---:|:---:|
-| [![CSV / TSV 操作デモを見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2b-ja.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [![LOG / TXT 操作デモを見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-search-ja.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
-| [▶ CSV / TSV 動画を再生](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [▶ LOG / TXT 動画を再生](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
-
----
-
-### ダウンロード
-
-**[Windows x64用インストーラー（GitHub Releases）](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases)**
+[ログ解析の流れを見る](https://www.quriotechnos.com/ja/software.html?productId=qurio-cell-viewer#log-analysis) · [複数ログの時系列比較用サンプル（ZIP）](https://www.quriotechnos.com/downloads/qurio-cell-log-timeline-samples.zip)
 
 ### 主な特徴
 
@@ -225,6 +199,7 @@ Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソ
 - 長文・複数行テキストの閲覧
 - 行番号表示と折り返し切り替え
 - 文字数や位置情報の確認
+- JSON・HTML・XMLの自動整形
 
 ### その他の機能
 
@@ -233,23 +208,46 @@ Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソ
 - 表示倍率・フォント設定
 - 日本語・英語の画面表示
 - CSV / TSVのファイル分割・結合
+- 追記されるLOG／TXTの末尾を追尾
+- 会社のSMTPを設定して列集計・時間帯別集計の結果をメール共有
 - 印刷プレビュー・印刷
-
-### ダウンロード
-
-GitHub ReleasesからWindows x64用インストーラーをダウンロードしてください。
-
-**[Qurio Cell Viewerをダウンロード](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases)**
-
-`QurioCellViewer-Setup-<version>.exe` を選択してください。
-
-本ソフトウェアは無料の閲覧専用ビューアです。Windowsの既定アプリの関連付けは自動変更しません。
 
 ### 対応OS
 
-現在、Qurio Cell ViewerはWindows x64向けに公開しています。
+Qurio Cell ViewerはWindows 11（64bit・x64）に対応しています。閲覧専用で、Windowsの既定アプリの関連付けは自動変更しません。
 
 macOS・Linuxへの対応は、ご要望に応じて検討します。
+
+### 2 TB相当の仮想CSV・LOGを再オープン
+
+仮想ドライブ上で生成したテストファイルは、CSV・LOGそれぞれ論理サイズ2 TB（2,000,000,000,000バイト）です。この検証では、初回の読み込みは索引作成を含めて約50分でした。動画では作成済みの索引を使って再オープンし、最終行のセルを下ペインで確認します。
+
+| 形式 | 最終行 | 動画 | 画面 |
+| --- | ---: | --- | --- |
+| CSV | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-ja.png) |
+| LOG | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-log-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-2tb-ja.png) |
+
+### 500GB級・約57億行のLOG（デモ動画とは別のテストファイル）— 最終行と長文表示
+
+![500GB・約57億行のLOG — 最終行と長文表示](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-500gb-ja.png)
+
+### 500GB級ファイルを再オープン
+
+| テストファイル | 行数 | デモ動画 |
+|---|---:|---|
+| 約546 GBのCSV | 81億行 | [▶ CSVの実演を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-csv-second-load.mp4) |
+| 500 GBのLOG | 3,669,950,004行 | [▶ LOGの実演を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-500gb-log-second-load.mp4) |
+
+動画では作成済みの索引を使って各ファイルを開き、最終行のセルを表示します。初回の読み込みは、索引作成を含めてどちらも約1時間10分でした。
+
+### 基本操作の動画を見る
+
+画像をクリックすると、公式サイトのMP4動画が開きます。
+
+| ▶ CSV / TSV 操作デモ | ▶ LOG / TXT 操作デモ |
+|:---:|:---:|
+| [![CSV / TSV 操作デモを見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2b-ja.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [![LOG / TXT 操作デモを見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-search-ja.png)](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
+| [▶ CSV / TSV 動画を再生](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_CSV_Demo.mp4) | [▶ LOG / TXT 動画を再生](https://www.quriotechnos.com/videos/qurio-cell-viewer/Qurio_Cell_Viewer_LOG_Demo.mp4) |
 
 ### スクリーンショット・操作動画
 
