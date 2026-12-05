@@ -14,15 +14,14 @@ Qurio Cell Viewer is a free, read-only Windows application for viewing large CSV
 
 Open the part of a large log you need, filter and count errors, and compare events across files in time order.
 
-**[Download Qurio Cell Viewer v1.0.1 for Windows x64](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/download/v1.0.1/QurioCellViewer-Setup-1.0.1.exe)**
+**[Download Qurio Cell Viewer v1.0.2 for Windows x64](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/download/v1.0.2/QurioCellViewer-Setup-1.0.2.exe)**
 
-[Release details](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/tag/v1.0.1) · [All releases](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases) · [Product page](https://www.quriotechnos.com/en/software.html?productId=qurio-cell-viewer) · [User guide](https://www.quriotechnos.com/en/software/qurio-cell-viewer/manual.html)
+[Release details](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/tag/v1.0.2) · [All releases](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases) · [Product page](https://www.quriotechnos.com/en/software.html?productId=qurio-cell-viewer) · [User guide](https://www.quriotechnos.com/en/software/qurio-cell-viewer/manual.html)
 
-### What's New in v1.0.1
+### What's New in v1.0.2
 
-- Large files reopen faster when a saved index is available. In testing, a 16 TB virtual log reopened in a few seconds.
-- Fixed column copying in tables with a header row.
-- In normal mode, select a cell, scroll, and Shift-click another cell to select the range.
+- You can now delete saved log column-split presets.
+- For unsplit logs, right-click the column header and choose **Count Whole Lines…** to count occurrences of each distinct log line.
 
 ### Log Analysis
 
@@ -158,15 +157,14 @@ Qurio Cell Viewerは、巨大なCSV・TSV・LOG・TXTファイルを表計算ソ
 
 巨大ログの必要な範囲を開き、エラーの絞り込み・集計から、複数ログの時系列比較まで行えます。
 
-**[Qurio Cell Viewer v1.0.1を無料ダウンロード（Windows x64）](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/download/v1.0.1/QurioCellViewer-Setup-1.0.1.exe)**
+**[Qurio Cell Viewer v1.0.2を無料ダウンロード（Windows x64）](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/download/v1.0.2/QurioCellViewer-Setup-1.0.2.exe)**
 
-[リリース詳細](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/tag/v1.0.1) · [過去のリリース](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases) · [製品ページ](https://www.quriotechnos.com/ja/software.html?productId=qurio-cell-viewer) · [操作マニュアル](https://www.quriotechnos.com/ja/software/qurio-cell-viewer/manual.html)
+[リリース詳細](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases/tag/v1.0.2) · [過去のリリース](https://github.com/Qurio-FF/qurio-cell-viewer-releases/releases) · [製品ページ](https://www.quriotechnos.com/ja/software.html?productId=qurio-cell-viewer) · [操作マニュアル](https://www.quriotechnos.com/ja/software/qurio-cell-viewer/manual.html)
 
-### v1.0.1の変更点
+### v1.0.2の変更点
 
-- 作成済みの索引がある大容量ファイルの再オープンを高速化しました。16 TB相当の仮想ログでは数秒で再オープンできました。
-- 見出し付きの表で列コピーに失敗する問題を修正しました。
-- 通常モードでセルを選択してスクロールした後も、Shift＋クリックで範囲選択できるようにしました。
+- 保存済みのログ列分割プリセットを削除できるようになりました。
+- 分割していないログも、列見出しを右クリックして **「1列のまま集計…」** を選ぶと、各行の全文が同じものをまとめて数えられます。
 
 ### ログ解析
 
