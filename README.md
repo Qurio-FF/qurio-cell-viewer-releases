@@ -91,14 +91,17 @@ Qurio Cell Viewer supports Windows 11 (64-bit, x64). The viewer is read-only and
 
 Support for macOS and Linux will be considered based on user demand.
 
-### Reopening a 2 TB Virtual CSV and a 16 TB Virtual Log
+### Virtual File Tests — 2 TB CSV and 16 TB / 20 TB Logs
 
 The generated CSV and log were tested on a virtual drive. The 2 TB CSV took about 50 minutes to open on the first run, including indexing. The 16 TB log took about two hours to index on the first run and reopened in a few seconds with the saved index. Both demos show a cell from the final row in the lower pane.
+
+**20 TB virtual log (156.25 billion lines).** Qurio Cell Viewer opened a generated log with a logical size of 20 TB (20,000,000,000,000 bytes) and displayed a cell from the final line in the lower pane. Initial indexing took approximately 2 hours and 40 minutes.
 
 | Test file | Final row or line | Demo | Screenshot |
 | --- | ---: | --- | --- |
 | 2 TB virtual CSV | 15,625,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-en.png) |
 | 16 TB virtual log | 125,000,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-16tb-log-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-16tb-en.png) |
+| 20 TB virtual log | 156,250,000,000 | [Watch the demo](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-20tb-log-second-load.mp4) | [View screenshot](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-20tb-en.png) |
 
 ### 500 GB LOG / Approx. 5.7 Billion Rows — Final Row and Long Text (Different File from the Video)
 
@@ -228,14 +231,17 @@ Qurio Cell ViewerはWindows 11（64bit・x64）に対応しています。閲覧
 
 macOS・Linuxへの対応は、ご要望に応じて検討します。
 
-### 2 TB相当の仮想CSVと16 TB相当の仮想LOGを再オープン
+### 仮想ファイルの検証 — 2 TB相当のCSVと16 TB・20 TB相当のLOG
 
 仮想ドライブ上で生成したファイルで検証しました。2 TB相当の仮想CSVは、索引作成を含む初回読み込みが約50分でした。16 TB相当の仮想LOGは、初回索引作成に約2時間かかり、作成済みの索引を使うと数秒で再オープンできました。どちらの動画でも、最終行のセルを下ペインで確認できます。
+
+**20 TB相当の仮想LOG（1,562億5,000万行）** では、論理サイズ20 TB（20,000,000,000,000バイト）の生成ログを開き、最終行のセルを下ペインに表示できることを確認しました。初回の索引作成は約2時間40分でした。
 
 | テストファイル | 最終行 | 動画 | 画面 |
 | --- | ---: | --- | --- |
 | 2 TB相当の仮想CSV | 15,625,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-2tb-csv-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-csv-2tb-ja.png) |
 | 16 TB相当の仮想LOG | 125,000,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-16tb-log-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-16tb-ja.png) |
+| 20 TB相当の仮想LOG | 156,250,000,000行目 | [動画を見る](https://www.quriotechnos.com/videos/qurio-cell-viewer/qurio-cell-viewer-20tb-log-second-load.mp4) | [画像を見る](https://www.quriotechnos.com/images/software/qurio-cell-viewer-log-20tb-ja.png) |
 
 ### 500GB級・約57億行のLOG（デモ動画とは別のテストファイル）— 最終行と長文表示
 
